@@ -49,14 +49,14 @@ Recipe Explorer is a Flutter mobile application that helps users find and explor
 ## 8. Screenshots
 
 ### Home Screen
-![Home Screen](lib/screenshots/home screen.png)
+![Home Screen](lib/screenshots/home .png)
 
 ### Recipe Detail Screen
 ![Recipe Detail Screen](lib/screenshots/recipe.png)
 
 ### Favorites Screen
-![Favorites Screen](lib/screenshots/favorities screen.png)
+![Favorites Screen](lib/screenshots/favorities .png)
 
 ### search Screen
-![search Screen](lib/screenshots/search screen.png)
+![search Screen](lib/screenshots/search .png)
 
