@@ -1,17 +1,62 @@
-# recipe_explorer
+# Recipe Explorer
 
-A new Flutter project.
+## 1. Student Information
+- **Name:** Srijana Bajagain
+- **Student ID:** 2024791032
 
-## Getting Started
+## 2. App Name
+Recipe Explorer
 
-This project is a starting point for a Flutter application.
+## 3. About the App
+Recipe Explorer is a Flutter mobile application that helps users find and explore different recipes. Users can browse meals by category, search for recipes, view recipe details, and save their favorite recipes.
 
-A few resources to get you started if this is your first Flutter project:
+## 4. Technologies Used
+- Flutter
+- Dart
+- TheMealDB API
+- HTTP package
+- Shared Preferences
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## 5. Flutter and Dart Version
+- **Flutter:** 3.50.1
+- **Dart:** 3.14.0
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 6. Main Features
+- Browse meal categories.
+- View meals by category.
+- Search recipes by name.
+- View recipe details, ingredients, and instructions.
+- Add recipes to favorites.
+- Remove recipes from favorites.
+- Save favorite recipes locally using Shared Preferences.
+
+## 7. How to Run the App
+1. Clone or download this GitHub repository.
+2. Open the project folder in VS Code.
+3. Open the terminal.
+4. Get the required packages:
+
+   ```bash
+   flutter pub get
+   ```
+
+5. Run the application:
+
+   ```bash
+   flutter run
+   ```
+
+## 8. Screenshots
+
+### Home Screen
+![Home Screen](lib/screenshots/home screen.png)
+
+### Recipe Detail Screen
+![Recipe Detail Screen](lib/screenshots/recipe.png)
+
+### Favorites Screen
+![Favorites Screen](lib/screenshots/favorities screen.png)
+
+### search Screen
+![search Screen](lib/screenshots/search screen.png)
+
