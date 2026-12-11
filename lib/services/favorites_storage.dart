@@ -31,4 +31,11 @@ class FavoritesStorage {
 
     await prefs.setStringList(storageKey, savedList);
   }
+   Future<void> removeFavorite(String idMeal) async {
+    final favorites = await loadFavorites();
+
+    favorites.removeWhere((meal) => meal.idMeal == idMeal);
+
+    await saveFavorites(favorites);
+  }
 }
