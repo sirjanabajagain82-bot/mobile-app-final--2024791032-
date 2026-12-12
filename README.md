@@ -29,8 +29,36 @@ Recipe Explorer is a Flutter mobile application that helps users find and explor
 - Add recipes to favorites.
 - Remove recipes from favorites.
 - Save favorite recipes locally using Shared Preferences.
+## 7. Project Structure
 
-## 7. How to Run the App
+lib/
+  main.dart
+
+  models/
+    category.dart
+    meal.dart
+
+  services/
+    meal_api.dart
+    favorites_storage.dart
+
+  screens/
+    home_screen.dart
+    meal_list_screen.dart
+    meal_detail_screen.dart
+    search_screen.dart
+    favorites_screen.dart
+
+  widgets/
+    meal_card.dart
+
+  screenshots/
+    home.png
+    detail.png
+    favorites.png
+    search.png
+
+## 8. How to Run the App
 1. Clone or download this GitHub repository.
 2. Open the project folder in VS Code.
 3. Open the terminal.
@@ -46,7 +74,8 @@ Recipe Explorer is a Flutter mobile application that helps users find and explor
    flutter run
    ```
 
-## 8. Screenshots
+
+## 9. Screenshots
 
 ### Home Screen
 ![Home Screen](lib/screenshots/home.png)
